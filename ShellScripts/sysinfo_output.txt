@@ -1,0 +1,23 @@
+============================================================
+                 SYSTEM INFORMATION REPORT
+============================================================
+Student   : Aditya Devgan
+Roll No.  : 2601060021
+Date      : 29 October 2026, 10:42:07
+Hostname  : LAPTOP-CGOTMGF0
+------------------------------------------------------------
+CPU Model : AMD Ryzen 7 7445HS with Radeon 740M Graphics
+CPU Cores : 16
+------------------------------------------------------------
+Total Memory : 7.4Gi
+Used Memory  : 765Mi
+Free Memory  : 6.2Gi
+------------------------------------------------------------
+Top 3 processes by CPU usage:
+USER       PID     %CPU   COMMAND
+aditya_+   4634    0.9    btop
+root       1       0.0    init
+aditya_+   4260    0.0    bash
+------------------------------------------------------------
+Report generated successfully.
+============================================================
