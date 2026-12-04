@@ -42,13 +42,18 @@ DeveloperPortfolio/
 │   └── sysinfo_output.txt
 ├── API/                    # Q3 — CO3: API responses, Python helper and summary
 │   ├── github_profile.json
+│   ├── github_profile_summary.json
 │   ├── sample_posts.json
 │   ├── github_api.py
 │   └── api_summary.md
 ├── Portfolio/              # Q4 — CO4: resume, roadmap and profile artefacts
 │   ├── resume.pdf
-│   └── learning_roadmap.md
+│   ├── learning_roadmap.md
+│   └── linkedin_profile.md
 ├── Screenshots/            # Supporting evidence referenced below
+│   ├── backup_demo.png
+│   ├── github_profile.png
+│   └── linkedin_profile.png
 ├── index.html              # GitHub Pages portfolio site
 ├── .gitignore
 └── README.md
@@ -101,8 +106,9 @@ python API/github_api.py
 
 **Folder:** [`Portfolio/`](Portfolio/)
 
-* [`resume.pdf`](Portfolio/resume.pdf) — one-page, ATS-friendly technical resume.
-* [`learning_roadmap.md`](Portfolio/learning_roadmap.md) — semester-wise plan from foundations to a chosen specialisation.
+* [`resume.pdf`](Portfolio/resume.pdf) — one-page, ATS-friendly technical resume with education, skills, the DeveloperPortfolio project and LinkedIn/GitHub links.
+* [`learning_roadmap.md`](Portfolio/learning_roadmap.md) — semester-wise plan from foundations to a chosen full-stack specialisation, with a certification schedule.
+* [`linkedin_profile.md`](Portfolio/linkedin_profile.md) — the exact headline, About text, education, skills and featured-project copy used on the LinkedIn profile, plus its URL.
 
 The public-facing layer is [`index.html`](index.html), deployed with GitHub Pages at
 **<https://addie911.github.io/DeveloperPortfolio/>**.
@@ -113,9 +119,23 @@ The public-facing layer is [`index.html`](index.html), deployed with GitHub Page
 
 | Evidence | Preview |
 |---|---|
-| Backup script success | ![Backup demo](Screenshots/backup_demo.png) |
+| Backup script success (`backup.sh`) | ![Backup demo](Screenshots/backup_demo.png) |
 | GitHub profile | ![GitHub profile](Screenshots/github_profile.png) |
 | LinkedIn profile | ![LinkedIn profile](Screenshots/linkedin_profile.png) |
+
+> **Note:** the LinkedIn image is an honest placeholder, not a captured screenshot — LinkedIn requires an authenticated session. The profile URL and the full profile copy are documented in [`Portfolio/linkedin_profile.md`](Portfolio/linkedin_profile.md); replace the image with a real screenshot once signed in, keeping the same filename.
+
+---
+
+## Deployment (GitHub Pages)
+
+| Setting | Value |
+|---|---|
+| Branch | `main` |
+| Folder | `/` (repository root) |
+| Live URL | <https://addie911.github.io/DeveloperPortfolio/> |
+
+Pages serves `index.html` directly from the repository root, so the resume link (`Portfolio/resume.pdf`) and the Linux/API document links work as relative paths.
 
 ---
 
@@ -126,6 +146,13 @@ The work is committed in logical stages (one per question) using Conventional Co
 ```bash
 git log --oneline
 ```
+
+| Prefix | Used for |
+|---|---|
+| `chore:` | repository scaffold and housekeeping |
+| `docs:` | Linux documentation, screenshots, resume, roadmap, profile copy |
+| `feat:` | Bash automation scripts and the portfolio website |
+| `data:` | API responses and the Python API client |
 
 ---
 
