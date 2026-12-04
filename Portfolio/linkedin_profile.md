@@ -2,11 +2,11 @@
 
 **Aditya Devgan** · 2601060021 · CSE103 Section C · K.R. Mangalam University
 
-> Use this page as the source of truth when completing the LinkedIn profile, then take a fresh screenshot and replace `Screenshots/linkedin_profile.png`.
+> The signed-in profile screenshot is saved as `Screenshots/linkedin_profile.png`. This page records the exact copy used there, so it can be reviewed without signing in to LinkedIn.
 
 ## Profile URL
 
-`https://www.linkedin.com/in/aditya-devgan`
+`https://www.linkedin.com/in/aditya-devgan-538104431`
 
 ## Headline
 

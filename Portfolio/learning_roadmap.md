@@ -135,4 +135,4 @@ As a backup, I will complete the **HackerRank Python (Basic)** skill certificati
 * Portfolio repository: <https://github.com/addie911/DeveloperPortfolio>
 * Live portfolio: <https://addie911.github.io/DeveloperPortfolio/>
 * GitHub profile: <https://github.com/addie911>
-* LinkedIn: <https://www.linkedin.com/in/aditya-devgan>
+* LinkedIn: <https://www.linkedin.com/in/aditya-devgan-538104431>

@@ -11,7 +11,7 @@
 | **Batch** | 2026–2029 |
 | **University** | K.R. Mangalam University, Gurugram |
 | **GitHub** | [@addie911](https://github.com/addie911) |
-| **LinkedIn** | [linkedin.com/in/aditya-devgan](https://www.linkedin.com/in/aditya-devgan) |
+| **LinkedIn** | [linkedin.com/in/aditya-devgan-538104431](https://www.linkedin.com/in/aditya-devgan-538104431) |
 | **Live portfolio** | [addie911.github.io/DeveloperPortfolio](https://addie911.github.io/DeveloperPortfolio/) |
 
 ---
@@ -123,7 +123,7 @@ The public-facing layer is [`index.html`](index.html), deployed with GitHub Page
 | GitHub profile | ![GitHub profile](Screenshots/github_profile.png) |
 | LinkedIn profile | ![LinkedIn profile](Screenshots/linkedin_profile.png) |
 
-> **Note:** the LinkedIn image is an honest placeholder, not a captured screenshot — LinkedIn requires an authenticated session. The profile URL and the full profile copy are documented in [`Portfolio/linkedin_profile.md`](Portfolio/linkedin_profile.md); replace the image with a real screenshot once signed in, keeping the same filename.
+> **Note:** the LinkedIn image was captured on 4 December 2026 from the signed-in profile at [linkedin.com/in/aditya-devgan-538104431](https://www.linkedin.com/in/aditya-devgan-538104431); it shows the profile header and the public profile URL. The full headline, About, education and skills copy is documented in [`Portfolio/linkedin_profile.md`](Portfolio/linkedin_profile.md).
 
 ---
 
@@ -159,6 +159,6 @@ git log --oneline
 ## Author
 
 **Aditya Devgan** · 2601060021 · CSE103 Section C · K.R. Mangalam University
-[GitHub](https://github.com/addie911) · [LinkedIn](https://www.linkedin.com/in/aditya-devgan) · [adityadevgan911rs@gmail.com](mailto:adityadevgan911rs@gmail.com)
+[GitHub](https://github.com/addie911) · [LinkedIn](https://www.linkedin.com/in/aditya-devgan-538104431) · [adityadevgan911rs@gmail.com](mailto:adityadevgan911rs@gmail.com)
 
 > Academic project submitted for CSE103. All command outputs, scripts and screenshots were produced by the author.
