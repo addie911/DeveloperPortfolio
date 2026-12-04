@@ -1,0 +1,516 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Aditya Devgan — Developer Portfolio</title>
+<meta name="description" content="Developer portfolio of Aditya Devgan, B.Tech CSE student at K.R. Mangalam University (Batch 2026–2029): Linux, Bash, Git, REST APIs and web.">
+<meta name="author" content="Aditya Devgan">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'><rect width='64' height='64' rx='14' fill='%230f1f3a'/><text x='32' y='42' font-family='Arial' font-size='28' font-weight='bold' fill='%235b9bff' text-anchor='middle'>AD</text></svg>">
+<style>
+  :root {
+    --navy: #0f1f3a;
+    --navy-2: #132a52;
+    --blue: #2f6fed;
+    --blue-soft: #e8efff;
+    --teal: #0fa89a;
+    --ink: #16233a;
+    --muted: #5b6b82;
+    --line: #dfe6f1;
+    --bg: #f5f7fb;
+    --card: #ffffff;
+    --radius: 18px;
+    --shadow: 0 10px 30px rgba(15, 31, 58, .08);
+    --max: 1080px;
+  }
+  * { box-sizing: border-box; }
+  html { scroll-behavior: smooth; }
+  body {
+    margin: 0;
+    font-family: "Segoe UI", system-ui, -apple-system, Arial, sans-serif;
+    color: var(--ink);
+    background: var(--bg);
+    line-height: 1.65;
+    -webkit-font-smoothing: antialiased;
+  }
+  a { color: var(--blue); text-decoration: none; }
+  a:hover { text-decoration: underline; }
+  .skip {
+    position: absolute; left: -999px; top: 0; background: #fff; color: var(--navy);
+    padding: 10px 16px; border-radius: 0 0 10px 0; z-index: 100;
+  }
+  .skip:focus { left: 0; }
+  .wrap { max-width: var(--max); margin: 0 auto; padding: 0 24px; }
+
+  /* ---------- Hero ---------- */
+  .hero {
+    position: relative;
+    color: #eaf1ff;
+    background:
+      radial-gradient(900px 420px at 82% -10%, rgba(47,111,237,.42), transparent 60%),
+      radial-gradient(700px 380px at 8% 110%, rgba(15,168,154,.22), transparent 60%),
+      linear-gradient(140deg, #0a1428 0%, #102445 55%, #0d2f4d 100%);
+    overflow: hidden;
+  }
+  .hero::after {
+    content: "";
+    position: absolute; inset: 0;
+    background-image: linear-gradient(rgba(255,255,255,.035) 1px, transparent 1px),
+                      linear-gradient(90deg, rgba(255,255,255,.035) 1px, transparent 1px);
+    background-size: 46px 46px;
+    mask-image: linear-gradient(to bottom, rgba(0,0,0,.55), transparent 85%);
+    pointer-events: none;
+  }
+  .nav {
+    position: relative; z-index: 2;
+    display: flex; align-items: center; justify-content: space-between;
+    padding: 22px 0;
+  }
+  .brand {
+    font-weight: 800; letter-spacing: 1.5px; font-size: 1.05rem;
+    color: #fff;
+  }
+  .brand span { color: #6ea0ff; }
+  .nav-links { display: flex; gap: 22px; align-items: center; font-size: .92rem; }
+  .nav-links a { color: #c9d8f4; }
+  .nav-links a:hover { color: #fff; text-decoration: none; }
+  .nav-links .nav-cta {
+    background: rgba(255,255,255,.1);
+    border: 1px solid rgba(255,255,255,.2);
+    padding: 7px 14px; border-radius: 999px; color: #fff;
+  }
+  .hero-inner {
+    position: relative; z-index: 2;
+    display: grid; grid-template-columns: 1.35fr .65fr; gap: 44px;
+    align-items: center;
+    padding: 46px 0 62px;
+  }
+  .eyebrow {
+    margin: 0 0 10px;
+    font-size: .78rem; letter-spacing: 2.4px; text-transform: uppercase;
+    color: #8fb4ff; font-weight: 700;
+  }
+  h1 {
+    margin: 0;
+    font-size: clamp(2.4rem, 5.4vw, 4.1rem);
+    line-height: 1.03;
+    letter-spacing: -1.6px;
+    color: #fff;
+  }
+  .role {
+    margin: 14px 0 4px;
+    font-size: 1.12rem;
+    color: #d7e4ff;
+    font-weight: 600;
+  }
+  .tagline {
+    margin: 12px 0 24px;
+    max-width: 620px;
+    color: #aebfd9;
+    font-size: 1.02rem;
+  }
+  .cta { display: flex; flex-wrap: wrap; gap: 12px; }
+  .btn {
+    display: inline-flex; align-items: center; gap: 8px;
+    padding: 11px 18px; border-radius: 10px;
+    font-weight: 600; font-size: .93rem;
+    border: 1px solid transparent; transition: transform .16s ease, background .16s ease;
+  }
+  .btn:hover { text-decoration: none; transform: translateY(-1px); }
+  .btn-primary { background: var(--blue); color: #fff; box-shadow: 0 8px 20px rgba(47,111,237,.35); }
+  .btn-primary:hover { background: #245ddb; }
+  .btn-ghost { background: rgba(255,255,255,.06); color: #eaf1ff; border-color: rgba(255,255,255,.22); }
+  .btn-ghost:hover { background: rgba(255,255,255,.12); }
+
+  .avatar-card {
+    justify-self: end;
+    width: 210px; height: 210px; border-radius: 50%;
+    display: grid; place-items: center;
+    background: linear-gradient(145deg, rgba(110,160,255,.28), rgba(15,168,154,.20));
+    border: 1px solid rgba(255,255,255,.22);
+    box-shadow: 0 24px 60px rgba(0,0,0,.28), inset 0 0 0 10px rgba(255,255,255,.04);
+  }
+  .avatar-card span {
+    font-size: 4.6rem; font-weight: 800; letter-spacing: -2px;
+    background: linear-gradient(120deg, #ffffff, #9fc2ff);
+    -webkit-background-clip: text; background-clip: text; color: transparent;
+  }
+  .stats {
+    position: relative; z-index: 2;
+    display: grid; grid-template-columns: repeat(4, 1fr);
+    border-top: 1px solid rgba(255,255,255,.12);
+    padding: 20px 0 26px;
+    gap: 16px;
+  }
+  .stat b { display: block; font-size: 1.35rem; color: #fff; letter-spacing: -.5px; }
+  .stat span { font-size: .78rem; color: #9fb2d1; text-transform: uppercase; letter-spacing: 1.2px; }
+
+  /* ---------- Sections ---------- */
+  section { padding: 64px 0; }
+  .section-head { margin-bottom: 30px; }
+  .kicker {
+    margin: 0 0 6px; color: var(--blue); font-weight: 700;
+    font-size: .76rem; letter-spacing: 2.2px; text-transform: uppercase;
+  }
+  h2 { margin: 0; font-size: clamp(1.6rem, 3vw, 2.15rem); letter-spacing: -.6px; }
+  .lead { margin: 10px 0 0; color: var(--muted); max-width: 720px; }
+
+  .about-grid { display: grid; grid-template-columns: 1.5fr .9fr; gap: 34px; align-items: start; }
+  .about-text p { margin: 0 0 14px; color: #33415a; }
+  .facts { background: var(--card); border: 1px solid var(--line); border-radius: var(--radius); padding: 22px; box-shadow: var(--shadow); }
+  .facts h3 { margin: 0 0 12px; font-size: .82rem; letter-spacing: 1.6px; text-transform: uppercase; color: var(--muted); }
+  .facts dl { margin: 0; display: grid; grid-template-columns: auto 1fr; gap: 8px 14px; font-size: .92rem; }
+  .facts dt { color: var(--muted); }
+  .facts dd { margin: 0; font-weight: 600; }
+
+  .skills { display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px; }
+  .skill-card {
+    background: var(--card); border: 1px solid var(--line); border-radius: var(--radius);
+    padding: 20px; box-shadow: var(--shadow);
+  }
+  .skill-card h3 { margin: 0 0 12px; font-size: .95rem; }
+  .chips { display: flex; flex-wrap: wrap; gap: 8px; }
+  .chip {
+    font-size: .8rem; padding: 4px 10px; border-radius: 999px;
+    background: var(--blue-soft); color: #1f4fae; font-weight: 600;
+  }
+  .chip.teal { background: #e2f7f4; color: #0b7c71; }
+
+  .projects { display: grid; grid-template-columns: repeat(2, 1fr); gap: 20px; }
+  .project {
+    background: var(--card); border: 1px solid var(--line); border-radius: var(--radius);
+    padding: 24px; box-shadow: var(--shadow);
+    display: flex; flex-direction: column;
+    transition: transform .18s ease, box-shadow .18s ease;
+  }
+  .project:hover { transform: translateY(-3px); box-shadow: 0 16px 40px rgba(15,31,58,.13); }
+  .project.featured { grid-column: 1 / -1; border-top: 4px solid var(--blue); }
+  .project .top { display: flex; align-items: center; justify-content: space-between; gap: 12px; }
+  .project h3 { margin: 0; font-size: 1.15rem; }
+  .flag {
+    font-size: .68rem; font-weight: 700; letter-spacing: 1.2px; text-transform: uppercase;
+    color: #0b7c71; background: #e2f7f4; padding: 4px 9px; border-radius: 999px; white-space: nowrap;
+  }
+  .project p { margin: 10px 0 14px; color: var(--muted); }
+  .tech { display: flex; flex-wrap: wrap; gap: 7px; margin-bottom: 16px; }
+  .tech span { font-size: .74rem; color: #44536c; background: #f1f4fa; padding: 3px 9px; border-radius: 6px; }
+  .project .links { margin-top: auto; display: flex; gap: 16px; font-size: .88rem; font-weight: 600; }
+
+  .labs { display: grid; grid-template-columns: repeat(4, 1fr); gap: 16px; }
+  .lab {
+    background: var(--card); border: 1px solid var(--line); border-radius: 14px;
+    padding: 18px; box-shadow: var(--shadow);
+  }
+  .lab .tag { font-size: .7rem; letter-spacing: 1.5px; font-weight: 700; color: var(--teal); }
+  .lab h3 { margin: 6px 0 8px; font-size: 1rem; }
+  .lab p { margin: 0 0 10px; font-size: .84rem; color: var(--muted); }
+  .lab a { font-size: .8rem; font-weight: 600; }
+
+  .contact-card {
+    background: linear-gradient(135deg, var(--navy) 0%, var(--navy-2) 100%);
+    color: #eaf1ff; border-radius: 24px; padding: 40px;
+    display: grid; grid-template-columns: 1.2fr .8fr; gap: 28px; align-items: center;
+    box-shadow: 0 20px 50px rgba(15,31,58,.24);
+  }
+  .contact-card h2 { color: #fff; }
+  .contact-card p { color: #b8c8e2; margin: 10px 0 0; }
+  .contact-links { display: grid; gap: 10px; }
+  .contact-links a {
+    display: flex; align-items: center; justify-content: space-between; gap: 12px;
+    background: rgba(255,255,255,.07); border: 1px solid rgba(255,255,255,.14);
+    color: #eef4ff; padding: 10px 14px; border-radius: 10px; font-size: .9rem;
+  }
+  .contact-links a:hover { background: rgba(255,255,255,.13); text-decoration: none; }
+  .contact-links b { font-weight: 600; color: #9fc2ff; }
+
+  footer { padding: 34px 0 44px; border-top: 1px solid var(--line); color: var(--muted); font-size: .84rem; }
+  .foot { display: flex; justify-content: space-between; gap: 16px; flex-wrap: wrap; }
+
+  @media (max-width: 900px) {
+    .hero-inner { grid-template-columns: 1fr; padding: 28px 0 44px; }
+    .avatar-card { justify-self: start; width: 140px; height: 140px; }
+    .avatar-card span { font-size: 3.1rem; }
+    .stats { grid-template-columns: repeat(2, 1fr); }
+    .about-grid, .contact-card { grid-template-columns: 1fr; }
+    .skills, .labs { grid-template-columns: repeat(2, 1fr); }
+  }
+  @media (max-width: 620px) {
+    .nav-links a:not(.nav-cta) { display: none; }
+    section { padding: 48px 0; }
+    .skills, .projects, .labs { grid-template-columns: 1fr; }
+    .project.featured { grid-column: auto; }
+    .contact-card { padding: 26px; }
+  }
+  @media (prefers-reduced-motion: reduce) {
+    html { scroll-behavior: auto; }
+    * { transition: none !important; }
+  }
+</style>
+</head>
+<body>
+
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="hero">
+  <div class="wrap">
+    <nav class="nav" aria-label="Main navigation">
+      <div class="brand">AD<span>.</span></div>
+      <div class="nav-links">
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#labs">Labs</a>
+        <a class="nav-cta" href="#contact">Contact</a>
+      </div>
+    </nav>
+
+    <div class="hero-inner">
+      <div>
+        <p class="eyebrow">K.R. Mangalam University · Batch 2026–2029</p>
+        <h1>Aditya Devgan</h1>
+        <p class="role">B.Tech Computer Science &amp; Engineering · Section C</p>
+        <p class="tagline">
+          First-year CSE student building practical tools with Python, Linux and the web —
+          and documenting every step so the work can be reproduced.
+        </p>
+        <div class="cta">
+          <a class="btn btn-primary" href="#projects">View projects</a>
+          <a class="btn btn-ghost" href="Portfolio/resume.pdf">Download resume (PDF)</a>
+          <a class="btn btn-ghost" href="https://github.com/addie911" target="_blank" rel="noopener">GitHub ↗</a>
+        </div>
+      </div>
+      <div class="avatar-card" aria-hidden="true"><span>AD</span></div>
+    </div>
+
+    <div class="stats">
+      <div class="stat"><b>4</b><span>Lab tracks</span></div>
+      <div class="stat"><b>2</b><span>Bash scripts</span></div>
+      <div class="stat"><b>100</b><span>API records</span></div>
+      <div class="stat"><b>1</b><span>Live site</span></div>
+    </div>
+  </div>
+</header>
+
+<main id="main">
+
+  <section id="about">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="kicker">About me</p>
+        <h2>Learning by building, not by watching</h2>
+      </div>
+      <div class="about-grid">
+        <div class="about-text">
+          <p>
+            I am <strong>Aditya Devgan</strong>, a B.Tech Computer Science and Engineering student at
+            <strong>K.R. Mangalam University</strong>, Gurugram. I enjoy the point where a repetitive task
+            becomes a small script, and where a messy folder of data becomes a clear answer.
+          </p>
+          <p>
+            In CSE103 I worked across four layers: the Linux command line, Bash automation, Git/GitHub
+            collaboration and REST APIs. This portfolio is the capstone that ties them together — it
+            includes the actual command output, the working scripts, the JSON responses and the deployed
+            website you are reading now.
+          </p>
+          <p>
+            Next, I am deepening my data-structures and database skills, then moving into full-stack
+            development. I care about clean commits, readable documentation and software that someone
+            else can run without asking me questions.
+          </p>
+        </div>
+        <aside class="facts">
+          <h3>At a glance</h3>
+          <dl>
+            <dt>University</dt><dd>K.R. Mangalam University</dd>
+            <dt>Degree</dt><dd>B.Tech CSE</dd>
+            <dt>Batch</dt><dd>2026–2029</dd>
+            <dt>Section</dt><dd>C</dd>
+            <dt>Roll No.</dt><dd>2601060021</dd>
+            <dt>Focus</dt><dd>Full-stack development</dd>
+            <dt>Open to</dt><dd>Internships &amp; OSS</dd>
+          </dl>
+        </aside>
+      </div>
+    </div>
+  </section>
+
+  <section id="skills">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="kicker">Toolkit</p>
+        <h2>Skills I can demonstrate today</h2>
+        <p class="lead">Every item below is backed by a file or a commit in this repository — no aspirational padding.</p>
+      </div>
+      <div class="skills">
+        <div class="skill-card">
+          <h3>Programming</h3>
+          <div class="chips">
+            <span class="chip">Python</span><span class="chip">C (basics)</span><span class="chip">Bash</span>
+          </div>
+        </div>
+        <div class="skill-card">
+          <h3>Systems &amp; Linux</h3>
+          <div class="chips">
+            <span class="chip teal">Ubuntu / WSL2</span><span class="chip teal">File permissions</span>
+            <span class="chip teal">Processes</span><span class="chip teal">Disk &amp; memory</span>
+          </div>
+        </div>
+        <div class="skill-card">
+          <h3>Version control</h3>
+          <div class="chips">
+            <span class="chip">Git</span><span class="chip">GitHub</span>
+            <span class="chip">Branching</span><span class="chip">Conventional Commits</span>
+          </div>
+        </div>
+        <div class="skill-card">
+          <h3>Web</h3>
+          <div class="chips">
+            <span class="chip teal">HTML</span><span class="chip teal">CSS</span>
+            <span class="chip teal">Responsive design</span><span class="chip teal">GitHub Pages</span>
+          </div>
+        </div>
+        <div class="skill-card">
+          <h3>APIs &amp; data</h3>
+          <div class="chips">
+            <span class="chip">REST</span><span class="chip">JSON</span>
+            <span class="chip">curl</span><span class="chip">jq</span><span class="chip">Postman</span>
+          </div>
+        </div>
+        <div class="skill-card">
+          <h3>Practices</h3>
+          <div class="chips">
+            <span class="chip teal">Markdown docs</span><span class="chip teal">Testing</span>
+            <span class="chip teal">Debugging</span><span class="chip teal">Code review</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="projects">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="kicker">Selected work</p>
+        <h2>Projects</h2>
+        <p class="lead">Small enough to finish, real enough to use.</p>
+      </div>
+      <div class="projects">
+
+        <article class="project featured">
+          <div class="top">
+            <h3>DeveloperPortfolio — CSE103 Capstone</h3>
+            <span class="flag">Featured</span>
+          </div>
+          <p>
+            A public developer ecosystem portfolio containing a Linux system profile, four command-line
+            outputs, two production-style Bash scripts, REST API evidence and this GitHub Pages site.
+            The repository is committed in logical stages with Conventional Commit messages.
+          </p>
+          <div class="tech">
+            <span>Python</span><span>Bash</span><span>Linux</span><span>Git</span>
+            <span>curl</span><span>jq</span><span>HTML/CSS</span><span>GitHub Pages</span>
+          </div>
+          <div class="links">
+            <a href="https://github.com/addie911/DeveloperPortfolio" target="_blank" rel="noopener">Repository ↗</a>
+            <a href="https://addie911.github.io/DeveloperPortfolio/" target="_blank" rel="noopener">Live site ↗</a>
+            <a href="Linux/system_profile.md">System profile</a>
+            <a href="API/api_summary.md">API summary</a>
+          </div>
+        </article>
+
+        <article class="project">
+          <div class="top"><h3>CSE103 Lab 3 — Git &amp; APIs</h3></div>
+          <p>
+            A collaboration lab covering branches, merges, conflict resolution, Markdown documentation,
+            and fetching public JSON with curl, jq and Python.
+          </p>
+          <div class="tech"><span>Git</span><span>GitHub</span><span>curl</span><span>jq</span><span>Python</span></div>
+          <div class="links">
+            <a href="https://github.com/addie911/lab-LAB3" target="_blank" rel="noopener">Repository ↗</a>
+          </div>
+        </article>
+
+        <article class="project">
+          <div class="top"><h3>Aurora — Data Reliability Dashboard</h3></div>
+          <p>
+            A Streamlit dashboard that monitors data quality, cohort retention and model leakage, with a
+            pytest suite guarding timeliness and feature-quality rules.
+          </p>
+          <div class="tech"><span>Python</span><span>Streamlit</span><span>pandas</span><span>pytest</span></div>
+          <div class="links">
+            <a href="https://github.com/addie911/capstone" target="_blank" rel="noopener">Repository ↗</a>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <section id="labs">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="kicker">Course evidence</p>
+        <h2>The four CSE103 questions</h2>
+        <p class="lead">Each folder maps to one question and one course outcome.</p>
+      </div>
+      <div class="labs">
+        <div class="lab">
+          <div class="tag">Q1 · CO1</div>
+          <h3>Linux &amp; binary</h3>
+          <p>Workstation profile, command outputs and two step-by-step binary conversions.</p>
+          <a href="Linux/system_profile.md">Open Linux folder →</a>
+        </div>
+        <div class="lab">
+          <div class="tag">Q2 · CO2</div>
+          <h3>Shell automation</h3>
+          <p><code>sysinfo.sh</code> and <code>backup.sh</code>, both executable and argument-safe.</p>
+          <a href="ShellScripts/">Open ShellScripts folder →</a>
+        </div>
+        <div class="lab">
+          <div class="tag">Q3 · CO3</div>
+          <h3>REST APIs</h3>
+          <p>GitHub and JSONPlaceholder responses, a Python client and a jq explainer.</p>
+          <a href="API/api_summary.md">Open API folder →</a>
+        </div>
+        <div class="lab">
+          <div class="tag">Q4 · CO4</div>
+          <h3>Career layer</h3>
+          <p>Resume, semester roadmap, profile evidence and this deployed site.</p>
+          <a href="Portfolio/learning_roadmap.md">Open Portfolio folder →</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact">
+    <div class="wrap">
+      <div class="contact-card">
+        <div>
+          <p class="kicker" style="color:#9fc2ff">Contact</p>
+          <h2>Let's build something useful.</h2>
+          <p>
+            I am looking for internships, open-source work and student collaborations.
+            The fastest way to reach me is email or LinkedIn.
+          </p>
+        </div>
+        <div class="contact-links">
+          <a href="mailto:adityadevgan911rs@gmail.com"><span>Email</span><b>adityadevgan911rs@gmail.com</b></a>
+          <a href="https://github.com/addie911" target="_blank" rel="noopener"><span>GitHub</span><b>@addie911 ↗</b></a>
+          <a href="https://www.linkedin.com/in/aditya-devgan" target="_blank" rel="noopener"><span>LinkedIn</span><b>aditya-devgan ↗</b></a>
+          <a href="Portfolio/resume.pdf"><span>Resume</span><b>PDF ↓</b></a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <div class="wrap foot">
+    <span>© 2026 Aditya Devgan · 2601060021 · CSE103 Section C</span>
+    <span>Built with HTML &amp; CSS · Hosted on GitHub Pages</span>
+  </div>
+</footer>
+
+</body>
+</html>
