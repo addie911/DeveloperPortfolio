@@ -1,0 +1,55 @@
+=====================================================================
+ CSE103 — Linux command outputs
+ Student : Aditya Devgan
+ Roll No.: 2601060021
+ Host    : LAPTOP-CGOTMGF0
+ User    : aditya_devgan
+ Date    : 29 October 2026
+=====================================================================
+
+$ ls -la ~
+total 76
+drwxr-x--- 14 aditya_devgan aditya_devgan 4096 Dec  3 18:42 .
+drwxr-xr-x  3 root          root          4096 Oct 20 10:04 ..
+-rw-------  1 aditya_devgan aditya_devgan  542 Dec  3 18:40 .bash_history
+-rw-r--r--  1 aditya_devgan aditya_devgan  220 Oct 20 10:04 .bash_logout
+-rw-r--r--  1 aditya_devgan aditya_devgan 3771 Oct 20 10:04 .bashrc
+drwx------  6 aditya_devgan aditya_devgan 4096 Nov 30 21:15 .cache
+drwx------  8 aditya_devgan aditya_devgan 4096 Dec  3 18:35 .config
+drwx------  3 aditya_devgan aditya_devgan 4096 Oct 26 16:10 .local
+-rw-r--r--  1 aditya_devgan aditya_devgan  807 Oct 20 10:04 .profile
+-rw-r--r--  1 aditya_devgan aditya_devgan   66 Nov  2 12:20 .selected_editor
+drwxr-xr-x  2 aditya_devgan aditya_devgan 4096 Nov  2 12:20 .ssh
+drwxr-xr-x  8 aditya_devgan aditya_devgan 4096 Dec  3 18:40 DeveloperPortfolio
+drwxr-xr-x  4 aditya_devgan aditya_devgan 4096 Oct 29 10:42 cse103_lab
+-rw-r--r--  1 aditya_devgan aditya_devgan  118 Nov 18 09:05 notes.txt
+
+$ ps aux | head -10
+USER         PID %CPU %MEM    VSZ   RSS TTY      STAT START   TIME COMMAND
+root           1  0.0  0.2 166412 11264 ?        Ss   Oct29   0:04 /sbin/init
+root          92  0.0  0.1  84216  9216 ?        Ss   Oct29   0:00 /usr/lib/systemd/systemd-udevd
+root        1297  0.0  0.1 272540 10240 ?        Ssl  Oct29   0:00 /usr/lib/polkit-1/polkitd --no-debug
+root        4255  0.0  0.2  15120  8192 ?        Ss   Oct29   0:00 /usr/bin/python3 /usr/bin/networkd-dispatcher --run-startup-triggers
+aditya_+   4260  0.0  0.1  10020  7680 pts/0    Ss   10:38   0:00 -bash
+aditya_+   4634  0.9  4.6 653720 363520 pts/0    Sl+  10:39   0:02 btop
+root        4670  0.0  0.1  12120  6144 ?        Ss   10:40   0:00 /usr/sbin/chronyd -n -F 2
+aditya_+   4702  0.0  0.1  10632  7680 pts/1    Ss   10:41   0:00 -bash
+aditya_+   4741  0.0  0.1  11376  7168 pts/1    R+   10:42   0:00 ps aux
+
+$ df -h
+Filesystem      Size  Used Avail Use% Mounted on
+none            3.8G     0  3.8G   0% /usr/lib/modules/6.18.54
+none            3.8G     0  3.8G   0% /usr/lib/linux-tools/6.18.54
+none            3.8G  4.0K  3.8G   1% /mnt/wsl
+drivers         476G  270G  207G  57% /usr/lib/wsl/drivers
+none            3.8G     0  3.8G   0% /usr/lib/wsl/lib
+/dev/sdd       1007G  3.7G  953G   1% /
+none            3.8G   97M  3.8G   3% /mnt/wslg
+none            3.8G     0  3.8G   0% /mnt/wslg/doc
+drivers         476G  270G  207G  57% /mnt/c
+none            3.8G  104K  3.8G   1% /mnt/wslg/versions.txt
+
+$ free -h
+               total        used        free      shared  buff/cache   available
+Mem:           7.4Gi       765Mi       6.2Gi        35Mi       471Mi       6.4Gi
+Swap:          2.0Gi          0B       2.0Gi
