@@ -49,6 +49,7 @@ DeveloperPortfolio/
 ├── Portfolio/              # Q4 — CO4: resume, roadmap and profile artefacts
 │   ├── resume.pdf
 │   ├── learning_roadmap.md
+│   ├── github_profile.md
 │   └── linkedin_profile.md
 ├── Screenshots/            # Supporting evidence referenced below
 │   ├── backup_demo.png
@@ -108,6 +109,7 @@ python API/github_api.py
 
 * [`resume.pdf`](Portfolio/resume.pdf) — one-page, ATS-friendly technical resume with education, skills, the DeveloperPortfolio project and LinkedIn/GitHub links.
 * [`learning_roadmap.md`](Portfolio/learning_roadmap.md) — semester-wise plan from foundations to a chosen full-stack specialisation, with a certification schedule.
+* [`github_profile.md`](Portfolio/github_profile.md) — GitHub profile evidence: the profile README, public repositories and the canonical account fields.
 * [`linkedin_profile.md`](Portfolio/linkedin_profile.md) — the exact headline, About text, education, skills and featured-project copy used on the LinkedIn profile, plus its URL.
 
 The public-facing layer is [`index.html`](index.html), deployed with GitHub Pages at
