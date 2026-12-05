@@ -8,7 +8,7 @@
 | **Roll No.** | 2601060021 |
 | **Course** | CSE103 — Foundations of Computer Science |
 | **Section** | C |
-| **Batch** | 2026–2029 |
+| **BCA** | 2026–2029 |
 | **University** | K.R. Mangalam University, Gurugram |
 | **GitHub** | [@addie911](https://github.com/addie911) |
 | **LinkedIn** | [linkedin.com/in/aditya-devgan-538104431](https://www.linkedin.com/in/aditya-devgan-538104431) |
