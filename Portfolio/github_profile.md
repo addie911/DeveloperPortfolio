@@ -46,7 +46,7 @@ Use these exact values when editing **GitHub → Settings → Public profile**, 
 | Field | Value |
 |---|---|
 | **Name** | Aditya Devgan |
-| **Bio** | B.Tech CSE Student at K.R. Mangalam University \| Python \| Linux \| Git |
+| **Bio** | BCA Student at K.R. Mangalam University \| Python \| Linux \| Git |
 | **Company** | K.R. Mangalam University |
 | **Location** | Gurugram, Haryana, India |
 | **Website** | https://addie911.github.io/DeveloperPortfolio/ |

@@ -1,6 +1,6 @@
 # Learning Roadmap — Aditya Devgan
 
-**B.Tech Computer Science & Engineering · K.R. Mangalam University · Batch 2026–2029**
+**Bachelor of Computer Applications (BCA) · K.R. Mangalam University · Batch 2026–2029**
 **Roll No.:** 2601060021 · **Current semester:** 1 · **Last updated:** December 2026
 
 This roadmap is deliberately realistic: each semester adds one layer of depth, produces a public artefact, and ends with a measurable checkpoint. It starts from the CSE103 foundation and grows towards a **Full-Stack Development** specialisation, with data science and DevOps kept as adjacent strengths.

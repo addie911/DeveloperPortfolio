@@ -10,11 +10,11 @@
 
 ## Headline
 
-> B.Tech CSE Student at K.R. Mangalam University | Python | Linux | Git | Aspiring Full-Stack Developer
+> BCA Student at K.R. Mangalam University | Python | Linux | Git | Aspiring Full-Stack Developer
 
 ## About
 
-> I am a first-year B.Tech Computer Science and Engineering student at K.R. Mangalam University, Gurugram (Batch 2026–2029). I am building strong foundations in Python, Linux and Git/GitHub, and I enjoy automating everyday tasks with small, well-documented scripts.
+> I am a first-year Bachelor of Computer Applications (BCA) student at K.R. Mangalam University, Gurugram (Batch 2026–2029). I am building strong foundations in Python, Linux and Git/GitHub, and I enjoy automating everyday tasks with small, well-documented scripts.
 >
 > This semester I completed the CSE103 lab sequence: Linux command-line work, Bash automation, Git collaboration, REST API interaction with curl and jq, and a deployed developer portfolio. My near-term goal is to earn the NPTEL Python certification and solve 150 data-structures problems by the end of Semester 2.
 >
@@ -25,7 +25,7 @@
 | Field | Value |
 |---|---|
 | School | K.R. Mangalam University |
-| Degree | Bachelor of Technology — Computer Science and Engineering |
+| Degree | Bachelor of Computer Applications (BCA) |
 | Dates | 2026 – 2029 |
 | Location | Gurugram, Haryana, India |
 
